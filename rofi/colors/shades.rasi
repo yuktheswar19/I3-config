@@ -1,0 +1,12 @@
+/**
+ * Matches the polybar "shades" palette used in ~/.config/polybar/config.ini
+ **/
+
+* {
+    background:     #1F1F1FFF;
+    background-alt: #292929FF;
+    foreground:     #FFFFFFFF;
+    selected:       #2196F3FF;
+    active:         #64B5F6FF;
+    urgent:         #C2454EFF;
+}
